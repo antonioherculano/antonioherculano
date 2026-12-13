@@ -1,7 +1,8 @@
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,100:172C43&height=210&text=Antonio%20Herculano&fontSize=48&fontColor=F8FAFC&fontAlignY=40&desc=DATA%20ENGINEERING%20%7C%20COMPUTER%20SCIENCE&descSize=14&descAlignY=66"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,100:172C43&height=210&text=Antonio%20Herculano&fontSize=48&fontColor=F8FAFC&fontAlignY=40&desc=DATA%20ENGINEERING&descSize=18&descAlignY=66"/>
 
 <br>
 
@@ -10,7 +11,6 @@
 [English](#english) &nbsp; | &nbsp; [Português](#português)
 
 </div>
-
 ---
 
 ## English
