@@ -11,7 +11,6 @@
 [English](#english) &nbsp; | &nbsp; [Português](#português)
 
 </div>
----
 
 ## English
 
