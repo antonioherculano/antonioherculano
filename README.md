@@ -5,8 +5,6 @@
 
 <br>
 
-**Python. SQL. Continuous learning.**
-
 <sub>Brasília, Brazil</sub>
 
 [English](#about) · [Português](#português)
