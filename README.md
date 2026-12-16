@@ -4,7 +4,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:242426&height=240&text=Antonio%20Herculano.&fontSize=48&fontColor=F5F5F7&fontAlignY=42&desc=Data%20Engineering.&descSize=22&descAlignY=65"/>
 
 <br>
-
 <sub>Brasília, Brazil</sub>
 
 [English](#about) · [Português](#português)
@@ -17,9 +16,9 @@
 
 ### Building with purpose.
 
-Computer Science student with professional experience in data analysis and process automation.
+Computer Science student focused on Data Engineering, with an interest in software development, process automation and cloud computing.
 
-Focused on Data Engineering, developing my technical foundation to build reliable solutions, improve data quality and automate business processes.
+Building reliable solutions through programming, data management and continuous learning.
 
 <br>
 
@@ -117,9 +116,9 @@ AWS Cloud fundamentals.
 
 ### Sobre mim
 
-Estudante de Ciência da Computação com experiência profissional em análise de dados e automação de processos.
+Estudante de Ciência da Computação com foco em Engenharia de Dados e interesse em desenvolvimento de software, automação de processos e computação em nuvem.
 
-Meu direcionamento profissional é a Engenharia de Dados, com foco no desenvolvimento de soluções confiáveis, na qualidade dos dados e na automação de processos empresariais.
+Desenvolvendo soluções confiáveis por meio da programação, do gerenciamento de dados e do aprendizado contínuo.
 
 ### Tecnologias
 
