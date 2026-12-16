@@ -1,157 +1,188 @@
 
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,100:172C43&height=210&text=Antonio%20Herculano&fontSize=48&fontColor=F8FAFC&fontAlignY=40&desc=DATA%20ENGINEERING&descSize=18&descAlignY=66"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:242426&height=240&text=Antonio%20Herculano.&fontSize=48&fontColor=F5F5F7&fontAlignY=42&desc=Data%20Engineering.&descSize=22&descAlignY=65"/>
 
 <br>
 
-**Python · SQL**
+**Python. SQL. Continuous learning.**
 
-[English](#english) &nbsp; | &nbsp; [Português](#português)
+<sub>Brasília, Brazil</sub>
+
+[English](#about) · [Português](#português)
 
 </div>
 
-## English
+<br>
 
-### About me
+## About
+
+### Building with purpose.
 
 Computer Science student with professional experience in data analysis and process automation.
 
-Focused on Data Engineering, with an interest in developing reliable solutions, improving data quality and automating business processes through programming.
+Focused on Data Engineering, developing my technical foundation to build reliable solutions, improve data quality and automate business processes.
 
-Based in Brasília, Brazil.
+<br>
 
-### Technology Stack
+---
 
-**Core Technologies**
+## Technologies
 
-![Python](https://img.shields.io/badge/Python-172C43?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-172C43?style=for-the-badge)
+### Core technologies
 
-**Tools & Platforms**
+![Python](https://img.shields.io/badge/Python-161617?style=for-the-badge&logo=python&logoColor=F5F5F7)
+![SQL](https://img.shields.io/badge/SQL-161617?style=for-the-badge&logoColor=F5F5F7)
 
-![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-21262D?style=flat-square&logo=sqlite&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-21262D?style=flat-square)
+### Tools & platforms
 
-**Academic Technologies**
+![Git](https://img.shields.io/badge/Git-242426?style=flat-square&logo=git&logoColor=F5F5F7)
+![GitHub](https://img.shields.io/badge/GitHub-242426?style=flat-square&logo=github&logoColor=F5F5F7)
+![SQLite](https://img.shields.io/badge/SQLite-242426?style=flat-square&logo=sqlite&logoColor=F5F5F7)
+![AWS](https://img.shields.io/badge/AWS-242426?style=flat-square)
 
-![C](https://img.shields.io/badge/C-21262D?style=flat-square&logo=c&logoColor=white)
+### Academic technology
 
-*Computer Science coursework.*
+![C](https://img.shields.io/badge/C-242426?style=flat-square&logo=c&logoColor=F5F5F7)
 
-### Featured Project
+<sub>Computer Science coursework.</sub>
 
-#### [Employee Management System — SGF](https://github.com/antonioherculano/Sistema_gestao_funcionarios)
+<br>
 
-![Business Application](https://img.shields.io/badge/Business_Application-172C43?style=flat-square)
-![In Development](https://img.shields.io/badge/In_Development-334155?style=flat-square)
+---
 
-A software solution being developed for the company where I work, designed to address real employee management needs, improve data reliability and optimize administrative processes.
+## Featured project
 
-The project is being developed incrementally, applying programming fundamentals, object-oriented design, data validation and automated testing.
+<div align="center">
 
-**Technical highlights:**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161617,100:303032&height=170&text=SGF.&fontSize=64&fontColor=F5F5F7&fontAlignY=40&desc=Employee%20Management%20System&descSize=16&descAlignY=72"/>
+
+</div>
+
+### Real problems. Real solutions.
+
+A business application being developed for the company where I work, designed to improve employee data reliability and optimize administrative processes.
+
+**Built with precision.**
 
 - Object-oriented data modeling.
 - Employee data validation.
 - Exception handling.
 - Automated unit testing.
-- Incremental development and version control.
+- Incremental development.
 
-`Python` `OOP` `Data Validation` `pytest`
+`Python` · `OOP` · `Data Validation` · `pytest`
 
-### Academic Projects
+<sub>Business application · In development</sub>
 
-#### [Product Management System — SGP](https://github.com/antonioherculano/sistema_cadastro_produtos)
+[Explore project →](https://github.com/antonioherculano/Sistema_gestao_funcionarios)
 
-An academic project developed in C as part of my Computer Science degree, applying programming fundamentals, data structures and CRUD operations.
+<br>
 
-`C` `CRUD` `Structs`
+---
 
-### Currently Learning
+## Academic project
 
-- Data Engineering fundamentals.
-- Programming and software development.
-- AWS Cloud fundamentals.
+### Product Management System.
+
+An academic project developed in C, applying programming fundamentals, data structures and CRUD operations.
+
+`C` · `CRUD` · `Structs`
+
+[Explore project →](https://github.com/antonioherculano/sistema_cadastro_produtos)
+
+<br>
+
+---
+
+## Currently learning
+
+**Data Engineering.**  
+Data fundamentals and reliable data solutions.
+
+**Software Development.**  
+Programming, software design and development practices.
+
+**Cloud Computing.**  
+AWS Cloud fundamentals.
+
+<br>
 
 ---
 
 ## Português
 
+<details>
+<summary>Leia a versão em português</summary>
+
+<br>
+
 ### Sobre mim
 
 Estudante de Ciência da Computação com experiência profissional em análise de dados e automação de processos.
 
-Meu direcionamento profissional é a Engenharia de Dados, com interesse no desenvolvimento de soluções confiáveis, na qualidade dos dados e na automação de processos empresariais por meio da programação.
-
-Brasília, Brasil.
+Meu direcionamento profissional é a Engenharia de Dados, com foco no desenvolvimento de soluções confiáveis, na qualidade dos dados e na automação de processos empresariais.
 
 ### Tecnologias
 
-**Tecnologias principais**
+**Principais:** Python e SQL.
 
-![Python](https://img.shields.io/badge/Python-172C43?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-172C43?style=for-the-badge)
+**Ferramentas e plataformas:** Git, GitHub, SQLite e AWS.
 
-**Ferramentas e plataformas**
-
-![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-21262D?style=flat-square&logo=sqlite&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-21262D?style=flat-square)
-
-**Tecnologias acadêmicas**
-
-![C](https://img.shields.io/badge/C-21262D?style=flat-square&logo=c&logoColor=white)
-
-*Tecnologia utilizada durante a graduação em Ciência da Computação.*
+**Tecnologia acadêmica:** C.
 
 ### Projeto em destaque
 
-#### [Sistema de Gestão de Funcionários — SGF](https://github.com/antonioherculano/Sistema_gestao_funcionarios)
+#### Sistema de Gestão de Funcionários — SGF
 
-![Aplicação Empresarial](https://img.shields.io/badge/Aplicação_Empresarial-172C43?style=flat-square)
-![Em Desenvolvimento](https://img.shields.io/badge/Em_Desenvolvimento-334155?style=flat-square)
-
-Solução de software em desenvolvimento para a empresa onde trabalho, com o objetivo de atender às necessidades reais de gestão de funcionários, aumentar a confiabilidade dos dados e otimizar processos administrativos.
-
-O projeto está sendo desenvolvido de forma incremental, aplicando fundamentos de programação, orientação a objetos, validação de dados e testes automatizados.
+Aplicação empresarial em desenvolvimento para a empresa onde trabalho, com o objetivo de aumentar a confiabilidade dos dados dos funcionários e otimizar processos administrativos.
 
 **Destaques técnicos:**
 
-- Modelagem de dados orientada a objetos.
-- Validação de dados dos funcionários.
+- Modelagem orientada a objetos.
+- Validação de dados.
 - Tratamento de exceções.
 - Testes unitários automatizados.
-- Desenvolvimento incremental e controle de versão.
+- Desenvolvimento incremental.
 
-`Python` `POO` `Validação de Dados` `pytest`
+`Python` · `POO` · `Validação de Dados` · `pytest`
 
-### Projetos acadêmicos
+[Explorar projeto →](https://github.com/antonioherculano/Sistema_gestao_funcionarios)
 
-#### [Sistema de Cadastro de Produtos — SGP](https://github.com/antonioherculano/sistema_cadastro_produtos)
+### Projeto acadêmico
 
-Projeto acadêmico desenvolvido em C durante a graduação em Ciência da Computação, aplicando fundamentos de programação, estruturas de dados e operações CRUD.
+#### Sistema de Cadastro de Produtos — SGP
 
-`C` `CRUD` `Structs`
+Projeto acadêmico desenvolvido em C, aplicando fundamentos de programação, estruturas de dados e operações CRUD.
+
+`C` · `CRUD` · `Structs`
+
+[Explorar projeto →](https://github.com/antonioherculano/sistema_cadastro_produtos)
 
 ### Atualmente estudando
 
-- Fundamentos de Engenharia de Dados.
-- Programação e desenvolvimento de software.
+- Engenharia de Dados.
+- Desenvolvimento de software.
 - Fundamentos de computação em nuvem AWS.
+
+</details>
+
+<br>
 
 ---
 
 <div align="center">
 
-<sub>BUILD · LEARN · EVOLVE</sub>
+**Designed with simplicity in mind.**
+
+<sub>Build. Learn. Evolve.</sub>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,100:172C43&height=20&section=footer"/>
+<sub>Antonio Herculano · Brasília, Brazil</sub>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:242426&height=8&section=footer"/>
 
 </div>
